@@ -168,6 +168,8 @@ This is an independent functional prototype, not an enterprise production deploy
 
 ## Repository Status
 
-The functional prototype has been implemented and tested. This repository currently documents the business use case, solution architecture, evaluation approach and key learnings.
+The functional prototype has been implemented and tested in Databricks Free Edition.
 
-Source code and supporting project artifacts will be added following a review of dependencies, credentials and information confidentiality.
+This repository contains the project documentation and source notebooks covering synthetic data generation, analytical functions, LLM integration, retrieval, orchestration and evaluation.
+
+The notebooks retain explanatory development comments and are provided to demonstrate the prototype's implementation and design decisions. Environment-specific configuration is required to reproduce the workflow.
